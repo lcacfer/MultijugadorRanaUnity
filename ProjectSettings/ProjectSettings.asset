@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 26
-  productGUID: 16a4ddd1c9b1bfc4399175aa99efb83f
+  productGUID: df7f57f97c8e2a84aa336f6624100514
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -13,7 +13,7 @@ PlayerSettings:
   useOnDemandResources: 0
   accelerometerFrequency: 60
   companyName: DefaultCompany
-  productName: PracticaFinalJuego
+  productName: JuegoFinal
   defaultCursor: {fileID: 0}
   cursorHotspot: {x: 0, y: 0}
   m_SplashScreenBackgroundColor: {r: 0.13725491, g: 0.12156863, b: 0.1254902, a: 1}
@@ -686,14 +686,14 @@ PlayerSettings:
   apiCompatibilityLevelPerPlatform: {}
   m_RenderingPath: 1
   m_MobileRenderingPath: 1
-  metroPackageName: PracticaFinalJuego
+  metroPackageName: JuegoFinal
   metroPackageVersion: 
   metroCertificatePath: 
   metroCertificatePassword: 
   metroCertificateSubject: 
   metroCertificateIssuer: 
   metroCertificateNotAfter: 0000000000000000
-  metroApplicationDescription: PracticaFinalJuego
+  metroApplicationDescription: JuegoFinal
   wsaImages: {}
   metroTileShortName: 
   metroTileShowName: 0
@@ -761,10 +761,10 @@ PlayerSettings:
   apiCompatibilityLevel: 6
   activeInputHandler: 0
   windowsGamepadBackendHint: 0
-  cloudProjectId: d31bcf6b-6c02-4590-9a53-8cd23af533a0
+  cloudProjectId: ca54c86f-85eb-4267-84a4-94ae19708b6a
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: PracticaFinalJuego
+  projectName: JuegoFinal
   organizationId: lola457
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
